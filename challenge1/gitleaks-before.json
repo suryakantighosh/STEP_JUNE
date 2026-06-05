@@ -1,0 +1,22 @@
+[
+ {
+  "RuleID": "github-pat",
+  "Description": "Uncovered a GitHub Personal Access Token, potentially leading to unauthorized repository access and sensitive content exposure.",
+  "StartLine": 10,
+  "EndLine": 10,
+  "StartColumn": 18,
+  "EndColumn": 57,
+  "Match": "ghp_123456789012345678901234567890123456",
+  "Secret": "ghp_123456789012345678901234567890123456",
+  "File": "challenge1/app.py",
+  "SymlinkFile": "",
+  "Commit": "aebb1e0fb841a32de39d4f6a391fefcbc07880f0",
+  "Entropy": 3.6464393,
+  "Author": "suryakantighosh",
+  "Email": "ghoshsuryakanti.official@gmail.com",
+  "Date": "2026-06-05T06:55:55Z",
+  "Message": "feat: add detectable id",
+  "Tags": [],
+  "Fingerprint": "aebb1e0fb841a32de39d4f6a391fefcbc07880f0:challenge1/app.py:github-pat:10"
+ }
+]
